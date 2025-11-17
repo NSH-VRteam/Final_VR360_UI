@@ -1,0 +1,1583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="1" apprev="20986" start="node51" appversion="7.1.8">
+  <panorama hideabout="1" id="node1">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="126.133" tilt="-24.3766"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Dining" datetime="" longitude="" nodeid="node1" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.862427" y="-0.41851" y_floorplan_percent="24.9233" x_floorplan_percent="51.3596" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node11}" description="" skinid="ht_node" id="Point01" pan="-354.73" target="" tilt="-23.69" title="Living"/>
+      <hotspot url="{node10}" description="" skinid="ht_node" id="Point02" pan="-168.49" target="" tilt="-21.76" title="Kitchen"/>
+      <hotspot url="{node8}" description="" skinid="ht_node" id="Point03" pan="-204.38" target="" tilt="-18.01" title="Kitchen"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point04" pan="-85.26" target="" tilt="-38.68" title="Hallway 1F"/>
+      <hotspot url="{node3}" description="" skinid="ht_node" id="Point05" pan="-87.03" target="" tilt="-16.22" title="Foyer"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node2">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-177.977" tilt="-1.13983"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Entry" datetime="" longitude="" nodeid="node2" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="1.1134" y="-1.09692" y_floorplan_percent="65.3241" x_floorplan_percent="66.3055" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node3}" description="" skinid="ht_node" id="Point01" pan="-179.39" target="" tilt="-36.62" title="Foyer"/>
+      <hotspot url="{node51}" description="" skinid="ht_node" id="Point03" pan="-91.3" target="" tilt="-11.2" title="Exterior View"/>
+      <hotspot url="{node12}" description="" skinid="ht_node" id="Point02" pan="-280.34" target="" tilt="-27.76" title="Living"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node3">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="87.2538" tilt="-2.10245"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Foyer" datetime="" longitude="" nodeid="node3" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.904655" y="-1.09417" y_floorplan_percent="65.1605" x_floorplan_percent="53.8745" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node2}" description="" skinid="ht_node" id="Point01" pan="-358.99" target="" tilt="-39.06" title="Entry"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point02" pan="-273.02" target="" tilt="-21.93" title="Hallway 1F"/>
+      <hotspot url="{node5}" description="" skinid="ht_node" id="Point03" pan="-97.92" target="" tilt="-46.97" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node4">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="2.20267" tilt="0.357687"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Garage" datetime="" longitude="" nodeid="node4" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.282898" y="-1.33862" y_floorplan_percent="79.7178" x_floorplan_percent="16.8473" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node13}" description="" skinid="ht_node" id="Point01" pan="-267.09" target="" tilt="-18.53" title="MudRoom"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node5">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-93.4352" tilt="-45.4089"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node5" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.888176" y="-1.25896" y_floorplan_percent="74.9744" x_floorplan_percent="52.8931" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node15}" description="" skinid="ht_node" id="Point01" pan="-88.69" target="" tilt="-52.23" title="Powder Room"/>
+      <hotspot url="{node3}" description="" skinid="ht_node" id="Point02" pan="-276.87" target="" tilt="-42.46" title="Foyer"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point03" pan="-273.81" target="" tilt="-16.52" title="Hallway 1F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node6">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-92.5171" tilt="1.10832"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node6" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.273285" y="-0.536957" y_floorplan_percent="31.9771" x_floorplan_percent="16.2748" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node10}" description="" skinid="ht_node" id="Point01" pan="-358.77" target="" tilt="-43.82" title="Kitchen"/>
+      <hotspot url="{node9}" description="" skinid="ht_node" id="Point02" pan="-267.75" target="" tilt="-43.36" title="Kitchen"/>
+      <hotspot url="{node13}" description="" skinid="ht_node" id="Point03" pan="-91.16" target="" tilt="-30.84" title="MudRoom"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node7">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="32.262" tilt="-0.584417"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Hallway 1F" datetime="" longitude="" nodeid="node7" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.923882" y="-0.683899" y_floorplan_percent="40.7279" x_floorplan_percent="55.0194" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node11}" description="" skinid="ht_node" id="Point01" pan="-321.19" target="" tilt="-19.68" title="Living"/>
+      <hotspot url="{node1}" description="" skinid="ht_node" id="Point02" pan="-240.04" target="" tilt="-30.46" title="Dining"/>
+      <hotspot url="{node3}" description="" skinid="ht_node" id="Point03" pan="-88.62" target="" tilt="-22.18" title="Foyer"/>
+      <hotspot url="{node23}" description="" skinid="ht_node" id="Point04" pan="-178.13" target="" tilt="5.42" title="Hallway 2F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node8">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-169.283" tilt="-0.0346603"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F" description="" source="" info="" author="" title="Kitchen" datetime="" longitude="" nodeid="node8" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.43396" y="-0.245476" y_floorplan_percent="14.6187" x_floorplan_percent="25.8434" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node9}" description="" skinid="ht_node" id="Point01" pan="-152.36" target="" tilt="-43.06" title="Kitchen"/>
+      <hotspot url="{node1}" description="" skinid="ht_node" id="Point02" pan="-22.29" target="" tilt="-19.24" title="Dining"/>
+      <hotspot url="" description="" skinid="WolfCrange_Info_PH" id="Point03" pan="-159.63" target="" tilt="-17.46" title=""/>
+      <hotspot url="" description="" skinid="WolfCrange_Info" id="Point04" pan="-161.68" target="_blank" tilt="-15.83" title=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node9">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="150.734" tilt="-37.8768"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F" description="" source="" info="" author="" title="Kitchen" datetime="" longitude="" nodeid="node9" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.274658" y="-0.369072" y_floorplan_percent="21.9791" x_floorplan_percent="16.3566" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node8}" description="" skinid="ht_node" id="Point01" pan="-308.57" target="" tilt="-37.53" title="Kitchen"/>
+      <hotspot url="{node6}" description="" skinid="ht_node" id="Point02" pan="-89.29" target="" tilt="-39.24" title="Hallway"/>
+      <hotspot url="{node10}" description="" skinid="ht_node" id="Point03" pan="-60.47" target="" tilt="-36.88" title="Kitchen"/>
+      <hotspot url="" description="" skinid="WolfCrange_Info_PH" id="Point04" pan="-200.35" target="" tilt="-33.54" title=""/>
+      <hotspot url="" description="" skinid="WolfCrange_Info" id="Point05" pan="-202.56" target="_blank" tilt="-37.61" title=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node10">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="137.879" tilt="0.0662733"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Kitchen" datetime="" longitude="" nodeid="node10" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.420227" y="-0.542107" y_floorplan_percent="32.2838" x_floorplan_percent="25.0256" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node1}" description="" skinid="ht_node" id="Point01" pan="-343.49" target="" tilt="-20.01" title="Dining"/>
+      <hotspot url="{node14}" description="" skinid="ht_node" id="Point02" pan="-87.32" target="" tilt="-38.68" title="Pantry"/>
+      <hotspot url="{node6}" description="" skinid="ht_node" id="Point03" pan="-171.89" target="" tilt="-54.17" title="Hallway"/>
+      <hotspot url="{node9}" description="" skinid="ht_node" id="Point04" pan="-232.03" target="" tilt="-33.69" title="Kitchen"/>
+      <hotspot url="" description="" skinid="WolfCrange_Info_PH" id="Point05" pan="-226.14" target="" tilt="-13.18" title=""/>
+      <hotspot url="" description="" skinid="WolfCrange_Info" id="Point06" pan="-224.15" target="_blank" tilt="-13.18" title=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node11">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-0.818601" tilt="-0.333458"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Living" datetime="" longitude="" nodeid="node11" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="1.22463" y="-0.42675" y_floorplan_percent="25.414" x_floorplan_percent="72.9299" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node1}" description="" skinid="ht_node" id="Point01" pan="-181.49" target="" tilt="-22.67" title="Dining"/>
+      <hotspot url="{node12}" description="" skinid="ht_node" id="Point02" pan="-78.96" target="" tilt="-25.29" title="Living"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point03" pan="-144.96" target="" tilt="-26.62" title="Hallway 1F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node12">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="99.8932" tilt="-0.626271"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F" description="" source="" info="" author="" title="Living" datetime="" longitude="" nodeid="node12" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="1.23562" y="-0.789299" y_floorplan_percent="47.0047" x_floorplan_percent="73.5841" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node11}" description="" skinid="ht_node" id="Point01" pan="-261.43" target="" tilt="-20.73" title="Living"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point02" pan="-202.95" target="" tilt="-23.96" title="Hallway 1F"/>
+      <hotspot url="{node2}" description="" skinid="ht_node" id="Point03" pan="-118.02" target="" tilt="-25.47" title="Entry"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node13">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="131.051" tilt="-7.81287"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="MudRoom" datetime="" longitude="" nodeid="node13" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.280151" y="-0.811272" y_floorplan_percent="48.3132" x_floorplan_percent="16.6837" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node6}" description="" skinid="ht_node" id="Point01" pan="-277.58" target="" tilt="-32.02" title="Hallway"/>
+      <hotspot url="{node9}" description="" skinid="ht_node" id="Point02" pan="-274.23" target="" tilt="-19.39" title="Kitchen"/>
+      <hotspot url="{node4}" description="" skinid="ht_node" id="Point03" pan="-89.41" target="" tilt="-25.83" title="Garage"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node14">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-67.9094" tilt="-0.258527"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms|Turn" description="" source="" info="" author="" title="Pantry" datetime="" longitude="" nodeid="node14" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.42572" y="-0.727501" y_floorplan_percent="43.3245" x_floorplan_percent="25.3527" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node10}" description="" skinid="ht_node" id="Point01" pan="-260.51" target="" tilt="-47.69" title="Kitchen"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node15">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-26.4971" tilt="0.404665"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="1F|1F_Rooms" description="" source="" info="" author="" title="Powder Room" datetime="" longitude="" nodeid="node15" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+      <mapcoords x="0.906029" y="-1.45329" y_floorplan_percent="86.5467" x_floorplan_percent="53.9562" mapid="FirstFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node5}" description="" skinid="ht_node" id="Point01" pan="-271.01" target="" tilt="-50.15" title="Hallway"/>
+      <hotspot url="{node3}" description="" skinid="ht_node" id="Point02" pan="-274.95" target="" tilt="-25.05" title="Foyer"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node16">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-55.3471" tilt="-27.254"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Bath 2" datetime="" longitude="" nodeid="node16" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.38668" y="-0.284271" y_floorplan_percent="16.9291" x_floorplan_percent="82.5802" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node17}" description="" skinid="ht_node" id="Point01" pan="-70.22" target="" tilt="-46.89" title="Bath 2"/>
+      <hotspot url="{node18}" description="" skinid="ht_node" id="Point02" pan="-148.48" target="" tilt="-21.35" title="Bedroom 2 "/>
+      <hotspot url="{node19}" description="" skinid="ht_node" id="Point03" pan="-122.86" target="" tilt="-32.38" title="Bedroom 2 "/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node17">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="62.5656" tilt="-12.7698"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Bath 2" datetime="" longitude="" nodeid="node17" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.44024" y="-0.388641" y_floorplan_percent="23.1446" x_floorplan_percent="85.7698" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node16}" description="" skinid="ht_node" id="Point01" pan="-227.71" target="" tilt="-46.15" title="Bath 2"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node18">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="62.1438" tilt="1.07245"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Bedroom 2 " datetime="" longitude="" nodeid="node18" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.01212" y="-0.520134" y_floorplan_percent="30.9753" x_floorplan_percent="60.274" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node19}" description="" skinid="ht_node" id="Point01" pan="-6.58" target="" tilt="-27.82" title="Bedroom 2 "/>
+      <hotspot url="{node34}" description="" skinid="ht_node" id="Point02" pan="-264.11" target="" tilt="-36.19" title="W.I.C 2"/>
+      <hotspot url="{node22}" description="" skinid="ht_node" id="Point03" pan="-165.31" target="" tilt="-54.48" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node19">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="121.307" tilt="-2.08682"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Bedroom 2 " datetime="" longitude="" nodeid="node19" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.31287" y="-0.537987" y_floorplan_percent="32.0384" x_floorplan_percent="78.1844" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node16}" description="" skinid="ht_node" id="Point01" pan="-288.15" target="" tilt="-31.63" title="Bath 2"/>
+      <hotspot url="{node34}" description="" skinid="ht_node" id="Point02" pan="-217.98" target="" tilt="-22.99" title="W.I.C 2"/>
+      <hotspot url="{node18}" description="" skinid="ht_node" id="Point03" pan="-181.45" target="" tilt="-29.51" title="Bedroom 2 "/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node20">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="0.234239" tilt="-10.6562"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Game Room" datetime="" longitude="" nodeid="node20" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.1079" y="-0.799255" y_floorplan_percent="47.5976" x_floorplan_percent="65.9783" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node21}" description="" skinid="ht_node" id="Point01" pan="-356.23" target="" tilt="-22.6" title="Game Room"/>
+      <hotspot url="{node22}" description="" skinid="ht_node" id="Point02" pan="-219.63" target="" tilt="-27.92" title="Hallway"/>
+      <hotspot url="{node23}" description="" skinid="ht_node" id="Point03" pan="-143.52" target="" tilt="-26.93" title="Hallway 2F"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point04" pan="-193.46" target="" tilt="1.7" title="Hallway 3F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node21">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="179.9" tilt="-6.84751"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Game Room" datetime="" longitude="" nodeid="node21" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.38256" y="-0.796509" y_floorplan_percent="47.4341" x_floorplan_percent="82.3349" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node20}" description="" skinid="ht_node" id="Point01" pan="-181.03" target="" tilt="-17.38" title="Game Room"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node22">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="23.4171" tilt="-0.834931"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|Turn" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node22" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.889893" y="-0.533867" y_floorplan_percent="31.7931" x_floorplan_percent="52.9953" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node23}" description="" skinid="ht_node_Turn" id="Point01" pan="-89.54" target="-157.0/-0.5/100.0" tilt="-17.45" title="Hallway 2F"/>
+      <hotspot url="{node20}" description="" skinid="ht_node" id="Point02" pan="-59.28" target="" tilt="-29.63" title="Game Room"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point03" pan="-132.03" target="" tilt="-2.84" title="Hallway 3F"/>
+      <hotspot url="{node28}" description="" skinid="ht_node" id="Point04" pan="-184.9" target="" tilt="-45.23" title="Laundry"/>
+      <hotspot url="{node18}" description="" skinid="ht_node" id="Point05" pan="-344.59" target="" tilt="-51.35" title="Bedroom 2 "/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node23">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-140.247" tilt="-0.35246"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|Turn" description="" source="" info="" author="" title="Hallway 2F" datetime="" longitude="" nodeid="node23" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.884399" y="-1.03271" y_floorplan_percent="61.5007" x_floorplan_percent="52.6682" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node7}" description="" skinid="ht_node" id="Point01" pan="-204.79" target="" tilt="-33.89" title="Hallway 1F"/>
+      <hotspot url="{node29}" description="" skinid="ht_node" id="Point02" pan="-7.54" target="" tilt="-40.83" title="Powder Room"/>
+      <hotspot url="{node22}" description="" skinid="ht_node_Turn" id="Point03" pan="-268.63" target="22.3/-1.4/100.0" tilt="-17.62" title="Hallway"/>
+      <hotspot url="{node20}" description="" skinid="ht_node" id="Point04" pan="-290.88" target="" tilt="-30.99" title="Game Room"/>
+      <hotspot url="{node31}" description="" skinid="ht_node" id="Point05" pan="-156" target="" tilt="-48.66" title="Primary Bedroom"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node24">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="48.7514" tilt="-1.92905"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Her W.I.C" datetime="" longitude="" nodeid="node24" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.252686" y="-0.53112" y_floorplan_percent="31.6295" x_floorplan_percent="15.048" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node25}" description="" skinid="ht_node" id="Point01" pan="-5.58" target="" tilt="-43.58" title="Her W.I.C"/>
+      <hotspot url="{node30}" description="" skinid="ht_node" id="Point02" pan="-63.8" target="" tilt="-40.06" title="Primary Bath"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node25">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="129.678" tilt="0.395565"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Her W.I.C" datetime="" longitude="" nodeid="node25" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.472412" y="-0.528374" y_floorplan_percent="31.466" x_floorplan_percent="28.1333" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node24}" description="" skinid="ht_node" id="Point01" pan="-173.61" target="" tilt="-39.18" title="Her W.I.C"/>
+      <hotspot url="{node30}" description="" skinid="ht_node" id="Point02" pan="-134.86" target="" tilt="-39.15" title="Primary Bath"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node26">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="64.9" tilt="-20.6667"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="His W.I.C" datetime="" longitude="" nodeid="node26" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.939331" y="-1.432" y_floorplan_percent="85.2791" x_floorplan_percent="55.9395" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node33}" description="" skinid="ht_node" id="Point01" pan="-187.2" target="" tilt="-27.45" title="Primary Bedroom"/>
+      <hotspot url="{node27}" description="" skinid="ht_node" id="Point02" pan="-286.66" target="" tilt="-44.39" title="His W.I.C"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node27">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-172.534" tilt="-0.0330748"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="His W.I.C" datetime="" longitude="" nodeid="node27" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.02448" y="-1.27819" y_floorplan_percent="76.1194" x_floorplan_percent="61.01" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node26}" description="" skinid="ht_node" id="Point01" pan="-121.05" target="" tilt="-41.67" title="His W.I.C"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node28">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="105.488" tilt="0.883963"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Laundry" datetime="" longitude="" nodeid="node28" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.736084" y="-0.478935" y_floorplan_percent="28.5218" x_floorplan_percent="43.8356" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node22}" description="" skinid="ht_node" id="Point01" pan="-38.91" target="" tilt="-41.94" title="Hallway"/>
+      <hotspot url="{node20}" description="" skinid="ht_node" id="Point02" pan="-46.16" target="" tilt="-19.48" title="Game Room"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node29">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-117.817" tilt="-48.8059"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Powder Room" datetime="" longitude="" nodeid="node29" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="1.10962" y="-1.08215" y_floorplan_percent="64.4449" x_floorplan_percent="66.0806" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node23}" description="" skinid="ht_node" id="Point01" pan="-185.61" target="" tilt="-35.41" title="Hallway 2F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node30">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-20.508" tilt="-0.816955"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Primary Bath" datetime="" longitude="" nodeid="node30" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.346069" y="-0.85247" y_floorplan_percent="50.7667" x_floorplan_percent="20.6093" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node32}" description="" skinid="ht_node" id="Point01" pan="-84.43" target="" tilt="-35" title="Primary Bedroom"/>
+      <hotspot url="{node24}" description="" skinid="ht_node" id="Point02" pan="-267.64" target="" tilt="-23.97" title="Her W.I.C"/>
+      <hotspot url="{node25}" description="" skinid="ht_node" id="Point03" pan="-281.27" target="" tilt="-23.54" title="Her W.I.C"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node31">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-146.312" tilt="-0.431727"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Primary Bedroom" datetime="" longitude="" nodeid="node31" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.77179" y="-1.12438" y_floorplan_percent="66.9597" x_floorplan_percent="45.962" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node23}" description="" skinid="ht_node" id="Point01" pan="-349.59" target="" tilt="-47.44" title="Hallway 2F"/>
+      <hotspot url="{node33}" description="" skinid="ht_node" id="Point02" pan="-117.68" target="" tilt="-38.47" title="Primary Bedroom"/>
+      <hotspot url="{node32}" description="" skinid="ht_node" id="Point03" pan="-185.98" target="" tilt="-22.78" title="Primary Bedroom"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node32">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-62.0303" tilt="-1.5283"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="Primary Bedroom" datetime="" longitude="" nodeid="node32" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.348816" y="-1.10516" y_floorplan_percent="65.8148" x_floorplan_percent="20.7728" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node33}" description="" skinid="ht_node" id="Point01" pan="-30.46" target="" tilt="-27.77" title="Primary Bedroom"/>
+      <hotspot url="{node31}" description="" skinid="ht_node" id="Point02" pan="-354.96" target="" tilt="-20.93" title="Primary Bedroom"/>
+      <hotspot url="{node30}" description="" skinid="ht_node" id="Point03" pan="-269.41" target="" tilt="-33.26" title="Primary Bath"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node33">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-178.055" tilt="-0.326675"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F|2F_Rooms" description="" source="" info="" author="" title="Primary Bedroom" datetime="" longitude="" nodeid="node33" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.672913" y="-1.32763" y_floorplan_percent="79.0636" x_floorplan_percent="40.0736" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node26}" description="" skinid="ht_node" id="Point01" pan="-39.96" target="" tilt="-38.95" title="His W.I.C"/>
+      <hotspot url="{node31}" description="" skinid="ht_node" id="Point02" pan="-295.15" target="" tilt="-36.11" title="Primary Bedroom"/>
+      <hotspot url="{node32}" description="" skinid="ht_node" id="Point03" pan="-216.58" target="" tilt="-21.84" title="Primary Bedroom"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node34">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-84.4417" tilt="-3.0311"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="2F" description="" source="" info="" author="" title="W.I.C 2" datetime="" longitude="" nodeid="node34" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="2F"/>
+      <mapcoords x="0.906372" y="-0.294914" y_floorplan_percent="17.5629" x_floorplan_percent="53.9767" mapid="SecondFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node18}" description="" skinid="ht_node" id="Point01" pan="-357.79" target="" tilt="-53.19" title="Bedroom 2 "/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node35">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="47.3039" tilt="-42.4981"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Balcony" datetime="" longitude="" nodeid="node35" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="1.16009" y="-0.378685" y_floorplan_percent="22.5516" x_floorplan_percent="69.0861" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node41}" description="" skinid="ht_node" id="Point01" pan="-49" target="" tilt="-26.28" title="GYM"/>
+      <hotspot url="{node39}" description="" skinid="ht_node" id="Point02" pan="-171.79" target="" tilt="-21.72" title="Bedroom 3"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node37">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node37/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-71.0404" tilt="-39.6077"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Bath 3" datetime="" longitude="" nodeid="node37" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.410271" y="-0.252342" y_floorplan_percent="15.0276" x_floorplan_percent="24.4326" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node39}" description="" skinid="ht_node" id="Point01" pan="-3.53" target="" tilt="-43.49" title="Bedroom 3"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node38">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node38/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-166.494" tilt="-45.031"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Bath 4" datetime="" longitude="" nodeid="node38" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.266075" y="-1.33896" y_floorplan_percent="79.7383" x_floorplan_percent="15.8454" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node40}" description="" skinid="ht_node" id="Point01" pan="-329.84" target="" tilt="-44.56" title="Bedroom 4"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node39">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node39/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="90.0988" tilt="-0.519743"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Bedroom 3" datetime="" longitude="" nodeid="node39" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.750847" y="-0.472069" y_floorplan_percent="28.1129" x_floorplan_percent="44.7148" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node45}" description="" skinid="ht_node" id="Point01" pan="-41.81" target="" tilt="-36.39" title="Hallway"/>
+      <hotspot url="{node37}" description="" skinid="ht_node" id="Point02" pan="-231.29" target="" tilt="-30.82" title="Bath 3"/>
+      <hotspot url="{node35}" description="" skinid="ht_node" id="Point03" pan="-343.29" target="" tilt="-21.85" title="Balcony"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node40">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node40/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-37.0962" tilt="-4.40211"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Bedroom 4" datetime="" longitude="" nodeid="node40" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.459709" y="-1.2442" y_floorplan_percent="74.0953" x_floorplan_percent="27.3768" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node42}" description="" skinid="ht_node" id="Point01" pan="-333.44" target="" tilt="-42.23" title="Hallway"/>
+      <hotspot url="{node38}" description="" skinid="ht_node" id="Point02" pan="-168.35" target="" tilt="-36.59" title="Bath 4"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node41">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node41/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-123.978" tilt="-0.675101"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="GYM" datetime="" longitude="" nodeid="node41" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="1.34136" y="-0.628624" y_floorplan_percent="37.4361" x_floorplan_percent="79.8814" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node44}" description="" skinid="ht_node" id="Point01" pan="-145.27" target="" tilt="-25.7" title="Hallway"/>
+      <hotspot url="{node35}" description="" skinid="ht_node" id="Point02" pan="-236.64" target="" tilt="-25.92" title="Balcony"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node42">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node42/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-86.2199" tilt="-0.37398"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node42" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.65197" y="-1.09589" y_floorplan_percent="65.2627" x_floorplan_percent="38.8264" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point01" pan="-334.69" target="" tilt="-31.76" title="Hallway 3F"/>
+      <hotspot url="{node49}" description="" skinid="ht_node" id="Point02" pan="-25.71" target="" tilt="-34.33" title="Study Room"/>
+      <hotspot url="{node40}" description="" skinid="ht_node" id="Point03" pan="-88.22" target="" tilt="-49.63" title="Bedroom 4"/>
+      <hotspot url="{node43}" description="" skinid="ht_node_Turn" id="Point04" pan="-175.14" target="86.5/-4.1/100.0" tilt="-39.51" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node43">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node43/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="92.3181" tilt="-0.970702"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|Turn" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node43" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.424004" y="-1.09589" y_floorplan_percent="65.2627" x_floorplan_percent="25.2505" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node42}" description="" skinid="ht_node" id="Point01" pan="-359.94" target="" tilt="-38.07" title="Hallway"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point02" pan="-352.38" target="" tilt="-19.13" title="Hallway 3F"/>
+      <hotspot url="{node47}" description="" skinid="ht_node" id="Point03" pan="-270.22" target="" tilt="-45.12" title="Media Room"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node44">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node44/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="19.0726" tilt="-1.152"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node44" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="1.07391" y="-0.834618" y_floorplan_percent="49.7035" x_floorplan_percent="63.9542" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point01" pan="-154.17" target="" tilt="-35.34" title="Hallway 3F"/>
+      <hotspot url="{node45}" description="" skinid="ht_node" id="Point02" pan="-197.56" target="" tilt="-36.13" title="Hallway"/>
+      <hotspot url="{node48}" description="" skinid="ht_node" id="Point03" pan="-264.73" target="" tilt="-41.57" title="Powder Room"/>
+      <hotspot url="{node41}" description="" skinid="ht_node" id="Point04" pan="-335.46" target="" tilt="-26.38" title="GYM"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node45">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node45/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="89.7699" tilt="-0.180488"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Hallway" datetime="" longitude="" nodeid="node45" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.881653" y="-0.64785" y_floorplan_percent="38.5811" x_floorplan_percent="52.5046" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node39}" description="" skinid="ht_node" id="Point01" pan="-241.06" target="" tilt="-33.22" title="Bedroom 3"/>
+      <hotspot url="{node44}" description="" skinid="ht_node" id="Point02" pan="-63.34" target="" tilt="-36.09" title="Hallway"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point03" pan="-89.7" target="" tilt="-24.51" title="Hallway 3F"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node46">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node46/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-124.018" tilt="-2.09623"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F" description="" source="" info="" author="" title="Hallway 3F" datetime="" longitude="" nodeid="node46" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.873413" y="-0.9692" y_floorplan_percent="57.7183" x_floorplan_percent="52.0139" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node22}" description="" skinid="ht_node" id="Point01" pan="-180.69" target="" tilt="-43.99" title="Hallway"/>
+      <hotspot url="{node49}" description="" skinid="ht_node" id="Point02" pan="-94.19" target="" tilt="-29.97" title="Study Room"/>
+      <hotspot url="{node45}" description="" skinid="ht_node" id="Point03" pan="-271.92" target="" tilt="-26.25" title="Hallway"/>
+      <hotspot url="{node44}" description="" skinid="ht_node" id="Point04" pan="-312.83" target="" tilt="-37" title="Hallway"/>
+      <hotspot url="{node42}" description="" skinid="ht_node" id="Point05" pan="-144.83" target="" tilt="-31.83" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node47">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node47/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-17.2855" tilt="-0.736505"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Media Room" datetime="" longitude="" nodeid="node47" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.219727" y="-0.782776" y_floorplan_percent="46.6162" x_floorplan_percent="13.0853" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node43}" description="" skinid="ht_node_0" id="Point01" pan="-56.6" target="-2.3/-3.5/100.0" tilt="-22.45" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node48">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node48/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-159.751" tilt="-51.9873"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Powder Room" datetime="" longitude="" nodeid="node48" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="1.06842" y="-0.63961" y_floorplan_percent="38.0904" x_floorplan_percent="63.6271" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node44}" description="" skinid="ht_node" id="Point01" pan="-90.45" target="" tilt="-43.81" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node49">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node49/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-93.6361" tilt="-34.9444"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="3F|3F_Rooms" description="" source="" info="" author="" title="Study Room" datetime="" longitude="" nodeid="node49" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="3F"/>
+      <mapcoords x="0.861053" y="-1.2466" y_floorplan_percent="74.2384" x_floorplan_percent="51.2779" mapid="ThirdFloor"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node42}" description="" skinid="ht_node" id="Point01" pan="-231.24" target="" tilt="-42.36" title="Hallway"/>
+      <hotspot url="{node46}" description="" skinid="ht_node" id="Point02" pan="-273.25" target="" tilt="-29.72" title="Hallway 3F"/>
+      <hotspot url="{node45}" description="" skinid="ht_node" id="Point03" pan="-271.39" target="" tilt="-15.63" title="Hallway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node50">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node50/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="4.83145" tilt="0.709678"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="Exterior" description="" source="" info="" author="" title="Entrance" datetime="" longitude="" nodeid="node50" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node53}" description="" skinid="ht_node" id="Point01" pan="-0.33" target="" tilt="-13.54" title="Pathway"/>
+      <hotspot url="{node54}" description="" skinid="ht_node" id="Point02" pan="-170.79" target="" tilt="-11.13" title="Street View "/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node51">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node51/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="270">
+      <start projection="4" fov="100" pan="-92.3517" tilt="-1.54596"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="Exterior" description="" source="" info="" author="" title="Exterior View" datetime="" longitude="" nodeid="node51" copyright="" heading="270" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node52}" description="" skinid="ht_node" id="Point01" pan="-4.97" target="" tilt="-19.43" title="Garage Exterior"/>
+      <hotspot url="{node2}" description="" skinid="ht_node" id="Point02" pan="-89.04" target="" tilt="-13.16" title="Entry"/>
+      <hotspot url="{node53}" description="" skinid="ht_node" id="Point03" pan="-176.25" target="" tilt="-23.09" title="Pathway"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node52">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node52/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="-132.932" tilt="-3.13312"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="Exterior" description="" source="" info="" author="" title="Garage Exterior" datetime="" longitude="" nodeid="node52" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node51}" description="" skinid="ht_node" id="Point01" pan="-179.08" target="" tilt="-18.32" title="Exterior View"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node53">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node53/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="2.98627" tilt="-1.19227"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="Exterior" description="" source="" info="" author="" title="Pathway" datetime="" longitude="" nodeid="node53" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node51}" description="" skinid="ht_node" id="Point01" pan="-0.16" target="" tilt="-14.19" title="Exterior View"/>
+      <hotspot url="{node50}" description="" skinid="ht_node" id="Point02" pan="-179.4" target="" tilt="-11.41" title="Entrance"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node54">
+    <input levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" width="2048" leveltilesize="510" height="2048" leveltileurl="tiles/node54/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelingroll="0">
+      <level preload="0" height="2048" predecode="0" width="2048"/>
+      <level preload="0" height="1024" predecode="0" width="1024"/>
+      <level preload="0" height="512" predecode="0" width="512"/>
+      <level preload="1" height="256" predecode="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90">
+      <start projection="4" fov="100" pan="2.15529" tilt="0.3021"/>
+      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" fovstereographic="330" pan="360" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata tags="Exterior" description="" source="" info="" author="" title="Street View " datetime="" longitude="" nodeid="node54" copyright="" heading="90" latitude="" comment="" customnodeid="">
+      <custompropertyvalue variablename="floor_indication" value="1F"/>
+    </userdata>
+    <hotspots height="20" smoothmovement="0" wordwrap="1" width="180">
+      <label enabled="1" borderalpha="1" background="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" textalpha="1" border="1" wordwrap="1" backgroundcolor="0xffffff"/>
+      <polystyle mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" borderalpha="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node50}" description="" skinid="ht_node" id="Point01" pan="-359.29" target="" tilt="-17.14" title="Entrance"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" enabled="1" softedge="0" zoomin="7" blendcolor="0x000000" delay="none" zoomout="0" zoomspeed="2" zoomafterinfov="140" type="mesh" zoomoutpause="1" zoomafteroutfov="40" blendtime="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control sensitivity="8" lockedmouse="0" invertcontrol="1" dblclickfullscreen="0" rubberband="0" zoomcentercursor="1" lockedkeyboardzoom="0" speedwheel="1" invertwheel="1" simulatemass="1" contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" contextfullscreen="0"/>
+  </panorama>
+  <masternode>
+    <userdata tags="" description="" copyright="" comment="" author="" title=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map floorplannorth="0" transparent="1" id="FirstFloor" index="0" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="1" type="file" tileformat="png"/>
+  <map floorplannorth="0" transparent="1" id="SecondFloor" index="1" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="1" type="file" tileformat="png"/>
+  <map floorplannorth="0" transparent="1" id="ThirdFloor" index="2" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="1" type="file" tileformat="png"/>
+  <map floorplannorth="0" transparent="1" id="FirstFloor_E" index="3" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="0" type="file" tileformat="png"/>
+  <map floorplannorth="0" transparent="1" id="SecondFloor_E" index="4" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="0" type="file" tileformat="png"/>
+  <map floorplannorth="0" transparent="1" id="FloorPlan01" index="5" width="4891" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 0)" height="4891" crispedges="0" type="file" tileformat="png"/>
+  <customproperty variablename="floor_indication" defaultvalue="" variabletype="0" propertytype="0"/>
+</tour>
